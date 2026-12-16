@@ -88,8 +88,8 @@ pip install -r requirements.txt
 ## Autor
 
 **[Seu Nome]**
-- GitHub: `https://github.com/[seu-usuario]`
-- LinkedIn: `[Link do seu LinkedIn]`
+- GitHub: `https://github.com/ricardoleite21-chronos`
+- LinkedIn: `https://www.linkedin.com/in/ricardo-oliveira-junqueira-leite-7b0a639a/
 
 ## Licença
 
